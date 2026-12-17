@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Storybox — interactive pop-up stories for curious hands." />
+  <title>Storybox — Johnny Builds to Mars</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#library" aria-label="Storybox home"><span class="brand-mark">✦</span> storybox</a>
+    <nav class="topnav" aria-label="Main navigation">
+      <a class="active" href="#library">Library</a>
+      <button class="profile" aria-label="Open profile"><span>J</span></button>
+    </nav>
+  </header>
+
+  <main id="library">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> A new kind of reading time</p>
+        <h1 id="hero-title">These stories<br /><em>are made to be touched.</em></h1>
+        <p class="hero-lede">Pop-up worlds for busy hands and curious minds. Read a little, play a little, and help each page turn.</p>
+        <button class="primary-button" id="open-featured">Open featured story <span>→</span></button>
+        <div class="hero-note"><span class="spark">✳</span><span>This experience is designed for wigglers, dreamers,<br />and everyone in between.</span></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="sun">✦</div>
+        <div class="cloud cloud-a"></div><div class="cloud cloud-b"></div>
+        <div class="mountain mountain-back"></div><div class="mountain mountain-front"></div>
+        <div class="hero-rocket"><div class="rocket-window"></div><div class="rocket-fin left"></div><div class="rocket-fin right"></div><div class="rocket-flame"></div></div>
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="hero-label"><span class="label-star">✦</span><strong>Johnny Builds<br />to Mars</strong><span class="label-arrow">↗</span></div>
+      </div>
+    </section>
+
+    <section class="shelf-section" aria-labelledby="shelf-title">
+      <div class="section-heading"><div><p class="eyebrow">Choose a world you want to visit.</p><h2 id="shelf-title">These are your stories.</h2></div><div class="shelf-controls"><button id="prev-shelf" aria-label="Previous stories">←</button><button id="next-shelf" aria-label="Next stories">→</button></div></div>
+      <div class="book-shelf" id="book-shelf" tabindex="0" aria-label="Story selection"></div>
+    </section>
+
+    <p class="image-credit">Rocket artwork: Templaterocket by Purzen, public domain via Wikimedia Commons. Astronaut artwork: Idil Keysan / Wikimedia Commons, CC BY-SA 4.0.</p>
+  </main>
+
+  <section class="reader" id="reader" aria-hidden="true">
+    <div class="reader-topbar"><button class="back-button" id="close-reader">← <span>Back to shelf</span></button><div class="reader-title"><span class="brand-mark">✦</span> storybox</div><div class="reader-tools"><button class="sound-toggle" id="sound-toggle" aria-label="Turn sound off" aria-pressed="true">♫ <span>Sound on</span></button><div class="page-counter" id="page-counter">COVER</div></div></div>
+    <div class="reader-stage" id="reader-stage"></div>
+    <div class="reader-hint" id="reader-hint"><span class="mouse-icon">↗</span> Drag the page to the bin to turn it</div>
+    <div class="trash-bin" id="trash-bin" aria-label="Trash bin for the page"><span>♻</span><small>DROP<br />HERE</small></div>
+  </section>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
